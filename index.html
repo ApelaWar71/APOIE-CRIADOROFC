@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0f18" />
+  <title>APELAWAR: Código Fortnite | Conteúdo Grátis, Sensibilidade e Performance</title>
+  <meta name="description" content="Use o código APELAWAR para apoiar um criador no Fortnite. Ganhe acesso a sensibilidade, configs de desempenho, painéis exclusivos e recompensas da comunidade. Conteúdo mobile-first, com UX 2025." />
+
+  <meta property="og:title" content="APELAWAR: Código Fortnite | Conteúdo Grátis, Sensibilidade e Performance" />
+  <meta property="og:description" content="Use o código APELAWAR para apoiar um criador no Fortnite. Ganhe acesso a sensibilidade, configs de desempenho, painéis exclusivos e recompensas da comunidade. Conteúdo mobile-first, com UX 2025." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.seu-site.com.br" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    @font-face {
+      font-family: 'Burbank Big Condensed';
+      src: url('https://d13853123b.ftn.gg/fonts/BurbankBigCondensed-Black.woff') format('woff');
+    }
+    :root{
+      --bg:#0a0f18;
+      --card:#101625cc;
+      --elev:#181e30cc;
+      --txt:#e8ecf8;
+      --muted:#b8bdd2;
+      --brand:#7e22ce;    /* roxo cyberpunk */
+      --brand-2:#3f7ae8;  /* azul elétrico */
+      --brand-3:#e83f7a;  /* magenta */
+      --brand-4:#18e874;  /* verde neon */
+      --ring:0 0 0 3px rgba(126, 34, 206, .25);
+      --radius:16px;
+      --shadow:0 10px 30px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.03);
+      --glass:backdrop-filter:saturate(160%) blur(10px);
+      --max:1100px;
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f7f8fb; --card:#ffffffd9; --elev:#ffffffcc; --txt:#121622; --muted:#5c6380; --shadow:0 10px 30px rgba(0,0,0,.08), inset 0 1px 0 rgba(255,255,255,.8);}
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--txt);
+      background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(63, 122, 232, 0.35), transparent 60%),
+        radial-gradient(900px 500px at -10% 20%, rgba(232, 63, 122, 0.3), transparent 60%),
+        radial-gradient(1000px 550px at 90% 120%, rgba(126, 34, 206, 0.3), transparent 60%),
+        linear-gradient(180deg, #0a0f18 0%, #080c14 100%);
+      background-color:var(--bg);
+      line-height:1.55;
+      overflow-x: hidden;
+      animation: background-move 180s infinite linear;
+    }
+    @keyframes background-move {
+        from { background-position: 0% 0%; }
+        to { background-position: 100% 100%; }
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin-inline:auto; padding-inline: clamp(16px, 4vw, 28px)}
+    header{
+      position:sticky; top:0; z-index:50;
+      background:linear-gradient(to bottom, rgba(10,15,24,.92), rgba(10,15,24,.6) 70%, transparent);
+      border-bottom:1px solid rgba(255,255,255,.05);
+      box-shadow: var(--shadow);
+      -webkit-backdrop-filter: blur(8px) saturate(160%); backdrop-filter: blur(8px) saturate(160%);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.4px
+    }
+    .brand .logo{
+      width:36px; height:36px; border-radius:10px;
+      background: conic-gradient(from 180deg at 50% 50%, var(--brand), var(--brand-2), var(--brand));
+      box-shadow: 0 0 0 2px rgba(255,255,255,.08), 0 10px 20px rgba(0,0,0,.35);
+    }
+    .nav .cta{
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+    }
+    .btn{
+      --pad:12px 16px;
+      display:inline-flex; align-items:center; gap:10px;
+      padding: var(--pad);
+      border-radius:14px; border:1px solid rgba(255,255,255,.08);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      box-shadow: var(--shadow);
+      cursor:pointer; transition: transform .12s ease, box-shadow .2s ease, background .2s ease;
+      will-change:transform;
+    }
+    .btn:hover{ transform: translateY(-1px)}
+    .btn:active{ transform: translateY(0)}
+    .btn.brand{ 
+      background:linear-gradient(180deg, var(--brand), var(--brand-2)); 
+      color:#fff; font-weight:800; border-color:transparent;
+      box-shadow: var(--shadow), 0 0 20px var(--brand);
+      animation: pulse-border 2s infinite ease-in-out;
+    }
+    @keyframes pulse-border {
+      0%, 100% { box-shadow: var(--shadow), 0 0 20px var(--brand); }
+      50% { box-shadow: var(--shadow), 0 0 30px var(--brand-2); }
+    }
+    .btn.ghost{ background:transparent }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px;
+      border:1px dashed rgba(255,255,255,.18); font-size:.88rem; color:var(--muted);
+      background:rgba(255,255,255,.05);
+    }
+    .hero{
+      padding: clamp(28px, 7vw, 60px) 0 24px;
+      text-align:center;
+    }
+    .hero h1{
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      margin: 14px 0 10px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+      font-family: 'Burbank Big Condensed', sans-serif;
+      text-shadow: 0 4px 12px rgba(0,0,0,.3), 0 0 40px var(--brand-2);
+    }
+    .hero h1 span{
+      animation: neon-pulse 3s infinite ease-in-out;
+      background-size: 200% auto;
+      text-shadow: 0 0 8px var(--brand), 0 0 12px var(--brand-2);
+    }
+    @keyframes neon-pulse {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.3); }
+    }
+    .hero p{ color:var(--muted); margin:0 auto; max-width:780px }
+    .codebox{
+      margin:20px auto 0; max-width:620px;
+      background: linear-gradient(180deg, rgba(63, 122, 232, 0.18), rgba(232, 63, 122, 0.12));
+      border:1px solid rgba(255,255,255,.14); border-radius: var(--radius);
+      padding: 14px; position:relative; box-shadow: var(--shadow);
+    }
+    .code{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      background: var(--card); border-radius:12px; padding: 14px 14px;
+      border:1px solid rgba(255,255,255,.08);
+      position:relative;
+    }
+    .code strong{ font-size:1.45rem; letter-spacing:1.2px; text-transform:uppercase; font-family: 'Burbank Big Condensed', sans-serif;}
+    .code .pulse-glow{
+      position:absolute; inset:0; background:linear-gradient(45deg, var(--brand), var(--brand-2));
+      filter:blur(24px); opacity:.4; animation:pulse-glow 3s infinite ease-in-out;
+      pointer-events:none; border-radius:12px
+    }
+    .code strong, .code .chip{ z-index:1 }
+    @keyframes pulse-glow{ 0%,100%{ opacity:.4; transform:scale(1)} 50%{ opacity:.8; transform:scale(1.03)} }
+
+    .grid{
+      display:grid; gap:16px; margin: clamp(18px, 4vw, 28px) 0;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 720px){ .grid{ grid-template-columns: repeat(2, 1fr)} }
+    @media (min-width: 980px){ .grid{ grid-template-columns: repeat(3, 1fr)} }
+
+    .card{
+      background: var(--card); border:1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius); padding:18px; box-shadow: var(--shadow);
+      position:relative; overflow:hidden;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .card:hover{
+      transform: translateY(-4px) scale(1.02) rotate(-1deg);
+      box-shadow: var(--shadow), 0 0 20px var(--brand-2);
+    }
+    .card h3{ margin: 6px 0 8px; font-size:1.08rem }
+    .card p{ color:var(--muted); margin:0 }
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:.78rem; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.12);
+      background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+      color:var(--muted); margin: 0 8px 8px 0
+    }
+    .ribbon{
+      position:absolute; top:14px; right:-34px; transform: rotate(30deg);
+      background: linear-gradient(180deg, var(--brand), var(--brand-2));
+      color:white; font-weight:700; padding:8px 50px; box-shadow: var(--shadow);
+    }
+    .steps{ display:grid; gap:8px; margin-top:10px }
+    .step{ display:flex; gap:12px; align-items:flex-start; background:rgba(0,0,0,.14); padding:10px; border-radius:12px; border:1px solid rgba(255,255,255,.06)}
+    .num{ width:26px; height:26px; display:inline-grid; place-content:center; border-radius:8px; background:linear-gradient(180deg, var(--brand), var(--brand-2)); color:var(--bg); font-weight:800}
+    .cta-row{ display:flex; flex-wrap:wrap; gap:10px; margin-top:12px }
+    .social{
+      display:grid; gap:14px; grid-template-columns: repeat(2, 1fr);
+    }
+    @media (min-width:720px){ .social{ grid-template-columns: repeat(4, 1fr)} }
+    .footer{
+      padding:38px 0 80px; color:var(--muted); text-align:center;
+    }
+    .hide{ display:none !important }
+    .chat-fab{
+      position:fixed; right:18px; bottom:18px; z-index:60;
+      border-radius:999px; width:56px; height:56px; display:grid; place-content:center;
+      box-shadow: var(--shadow);
+      background:linear-gradient(180deg, var(--brand), var(--brand-2));
+      border: none; cursor:pointer;
+      animation: pulse-fab 2s infinite ease-in-out;
+    }
+    @keyframes pulse-fab {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    .chat-panel{
+      position:fixed; right:18px; bottom:86px; width:min(360px, 92vw);
+      background:var(--elev); color:var(--txt); border-radius:18px; border:1px solid rgba(255,255,255,.12);
+      box-shadow: var(--shadow); overflow:hidden; display:none; z-index:60;
+      -webkit-backdrop-filter: blur(10px) saturate(160%); backdrop-filter: blur(10px) saturate(160%);
+    }
+    .chat-head{ 
+      padding:12px 14px; display:flex; align-items:center; justify-content:space-between; 
+      border-bottom:1px solid rgba(255,255,255,.08);
+      background-color: var(--card);
+    }
+    .chat-title-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .chat-title-wrapper .verified-badge {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.8em;
+      color: var(--brand);
+    }
+    .chat-title-wrapper .online-status {
+        width: 8px;
+        height: 8px;
+        background-color: var(--brand);
+        border-radius: 50%;
+        box-shadow: 0 0 6px var(--brand);
+    }
+    .chat-body{
+      max-height:48vh; overflow:auto; padding:14px; display:flex; flex-direction:column; gap:10px;
+    }
+    .msg{
+      padding:10px 12px; border-radius:12px; max-width:85%;
+      background:#0f1e28; border:1px solid rgba(255,255,255,.08)
+    }
+    .msg.user{ align-self:flex-end; background:linear-gradient(180deg, var(--brand), var(--brand-2)); color:var(--bg); border-color:transparent}
+    .msg-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .msg-buttons button {
+      flex-grow: 1;
+      font-size: 0.85rem;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.12);
+      color: var(--txt);
+      cursor: pointer;
+      transition: background .2s ease;
+    }
+    .msg-buttons button:hover {
+      background: rgba(255,255,255,.2);
+    }
+    .chat-foot{ display:flex; gap:8px; padding:12px; border-top:1px solid rgba(255,255,255,.08)}
+    .chat-foot input{
+      flex:1; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(0,0,0,.25); color:var(--txt)
+    }
+    .chat-foot button{ padding:0 14px }
+    .ar-demo{
+      position:fixed; inset:0; background:rgba(0,0,0,.6); display:none; align-items:center; justify-content:center; z-index:70;
+    }
+    .ar-modal{
+      background:var(--card); border:1px solid rgba(255,255,255,.12); border-radius:20px; width:min(520px, 92vw); padding:18px; box-shadow: var(--shadow)
+    }
+    .ar-stage{
+      height:280px; border-radius:16px; border:1px dashed rgba(255,255,255,.18);
+      display:grid; place-content:center; color:var(--muted);
+      background: repeating-linear-gradient(45deg, rgba(122,165,255,.12) 0 10px, rgba(108,240,167,.1) 10px 20px);
+    }
+    .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0 }
+    #toast-message {
+      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+      background: rgba(0,0,0,.8); color: #fff; padding: 10px 14px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,.12); z-index: 80; opacity: 0;
+      transition: opacity .3s ease;
+    }
+    #toast-message.show { opacity: 1; }
+
+    /* Novos estilos */
+    .avatar{
+      width:100px; height:100px; border-radius:999px;
+      border: 3px solid var(--brand); box-shadow: 0 0 12px var(--brand);
+      margin-inline: auto; margin-bottom: 12px;
+    }
+    .video-grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .video-card{
+      display: block;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow);
+      background: var(--card);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .video-card:hover{
+      transform: translateY(-4px);
+      box-shadow: var(--shadow), 0 0 20px rgba(63, 122, 232, 0.4);
+    }
+    .video-card img{
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .video-info{
+      padding: 12px;
+    }
+    .video-info h4{
+      font-size: 1rem;
+      margin: 0;
+      line-height: 1.3;
+    }
+    .video-info small{
+      display: block;
+      color: var(--muted);
+      font-size: .8rem;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast-message" role="status" aria-live="polite"></div>
+  <header>
+    <div class="wrap nav" aria-label="Cabeçalho">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>APELAWAR • Fortnite</span>
+      </div>
+      <div class="cta">
+        <a class="btn ghost" href="#como-usar">Como usar o código</a>
+        <button class="btn brand" id="copyTop" aria-label="Copiar código de criador APELAWAR para Fortnite">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 9V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+          COPIAR CÓDIGO
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="inicio">
+      <span class="badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9M13 2a2 2 0 0 1 2 2v5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Apoie um Criador no Fortnite
+      </span>
+      <h1>Use o código <span style="background:linear-gradient(90deg, var(--brand), var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent; font-weight:900;">APELAWAR</span> e destrave conteúdos grátis, painéis de sensibilidade e muito mais!</h1>
+      <p>Seu apoio financia conteúdos e libera recompensas exclusivas para a comunidade: presets de <em>sense</em>, configs de desempenho, HUD, curvas, scripts úteis (permitidos), e acesso antecipado a painéis novos.</p>
+
+      <div class="codebox" role="region" aria-label="Copiar código de criador">
+        <div class="code">
+          <div class="pulse-glow"></div>
+          <div>
+            <div class="chip">Criador</div>
+            <strong>APELAWAR</strong>
+          </div>
+          <div class="cta-row">
+            <button class="btn brand" id="copyMain" aria-label="Copiar código APELAWAR">COPIAR CÓDIGO</button>
+            <a class="btn" href="#social">Seguir & Receber bônus</a>
+          </div>
+        </div>
+        <small style="display:block; margin-top:8px; color:var(--muted)">Cole em <strong>“Apoie um Criador”</strong> dentro da Loja do Fortnite.</small>
+      </div>
+    </section>
+
+    <section aria-label="Conteúdo de vídeo">
+      <h2 style="margin: 8px 0 6px;">Últimos Conteúdos em Vídeo 🔥</h2>
+      <p style="color:var(--muted); margin-bottom: 20px;">Confira os vídeos mais recentes de performance e sensibilidade no Fortnite. Novidades toda semana!</p>
+      <div class="video-grid">
+        <a class="video-card" href="https://youtu.be/WSn_4saunpE" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/WSn_4saunpE/mqdefault.jpg" alt="Thumbnail do vídeo: [🚀]ESTILO PAINEL 2025 | APP GERANDO 100% • VARIOS MÉTODOS × ESTILO TRAVAZAP 2025 | PRIVADO EXPLANAD!">
+          <div class="video-info">
+            <h4>[🚀]ESTILO PAINEL 2025 | APP GERANDO 100% • VARIOS MÉTODOS × ESTILO TRAVAZAP 2025 | PRIVADO EXPLANAD!</h4>
+            <small>APELA DUS IMUNES 🅥</small>
+          </div>
+        </a>
+        <a class="video-card" href="#inicio" target="_blank" rel="noopener">
+          <img src="https://i.ibb.co/5gXrwd5T/IMG-2767.jpg" alt="Apoie o criador APELAWAR">
+          <div class="video-info">
+            <h4>Use o nosso código e tenha acesso a conteudos premium!</h4>
+            <small>APELAWAR</small>
+          </div>
+        </a>
+        <a class="video-card" href="#inicio" target="_blank" rel="noopener">
+          <img src="https://i.ibb.co/5gXrwd5T/IMG-2767.jpg" alt="Apoie o criador APELAWAR">
+          <div class="video-info">
+            <h4>Seja um apoiador e tenha acesso a configurações secretas de pro players!</h4>
+            <small>APELAWAR</small>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section aria-label="Depoimentos da comunidade">
+      <h2 style="margin-top: 28px; margin-bottom: 6px;">O que a comunidade diz?</h2>
+      <p style="color:var(--muted); margin-bottom: 20px;">Veja como os presets e configs do APELAWAR estão mudando a experiência de jogo. ✨</p>
+      <div class="grid">
+        <article class="card">
+          <h3>"Meu K/D subiu 30%!"</h3>
+          <p>"Usei as configs de mouse e mira e a diferença foi brutal. Meu K/D subiu 30% e a mira tá muito mais consistente. Recomendo 100%!"</p>
+          <div class="cta-row" style="margin-top: 10px;">
+            <span class="chip">@GamerProBR</span>
+            <span class="chip">PC Player</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>"Sem lag no meu celular antigo"</h3>
+          <p>"Achei que meu celular não rodava mais Fortnite, mas com as dicas de otimização de bateria e os presets do site, o lag sumiu. Incrível!"</p>
+          <div class="cta-row" style="margin-top: 10px;">
+            <span class="chip">@MobileLegend</span>
+            <span class="chip">Mobile Player</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>"Achei a sensibilidade ideal"</h3>
+          <p>"Nunca consegui achar a sensibilidade ideal para o meu controle, mas o painel interativo me ajudou a encontrar o "sweet spot". Valeu!"</p>
+          <div class="cta-row" style="margin-top: 10px;">
+            <span class="chip">@XboxKing</span>
+            <span class="chip">Console Player</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Benefícios e valor">
+      <div class="grid">
+        <article class="card">
+          <span class="ribbon">NOVO</span>
+          <h3>Conteúdos Grátis Semanais</h3>
+          <p>Presets prontos de sensibilidade, DPI/Hz, deadzones, aim assist e curvas. Atualizados para a meta atual.</p>
+          <div class="cta-row">
+            <span class="chip">Meta 2025</span><span class="chip">Aim & Build</span><span class="chip">Zero Custo</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Painéis de Sensibilidade Premium</h3>
+          <p>Dash interativo para testar e salvar <em>ranges</em> ideais (X/Y, ADS, Scope) com recomendações dinâmicas por dispositivo.</p>
+          <div class="cta-row">
+            <span class="chip">Controller / KBM</span><span class="chip">Mobile</span><span class="chip">NVIDIA/AMD</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Performance & FPS Boost</h3>
+          <p>Configs de sistema, gráficos competitivos, FSR/DLSS e otimizações seguras. Tudo explicado passo a passo.</p>
+          <div class="cta-row">
+            <span class="chip">Low-end friendly</span><span class="chip">Sem ban</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Desafios e Sorteios de Apoiadores</h3>
+          <p>Eventos mensais com prêmios in-game e destaque nas redes. Quanto mais apoiar, mais chances.</p>
+          <div class="cta-row">
+            <span class="chip">Mensal</span><span class="chip">Comunidade</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Suporte Rápido via Chatbot + Telegram</h3>
+          <p>Tire dúvidas na hora: escolha seu dispositivo e receba um preset recomendado automaticamente.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://t.me/OverBan07" target="_blank" rel="noopener" aria-label="Entrar no grupo do Telegram">Entrar no Telegram</a>
+          </div>
+        </article>
+        <article class="card" id="como-usar">
+          <h3>Como usar o código no Fortnite</h3>
+          <div class="steps">
+            <div class="step"><span class="num">1</span><div>Acesse a <strong>Loja de Itens</strong>.</div></div>
+            <div class="step"><span class="num">2</span><div>Clique em <strong>Apoie um Criador</strong>.</div></div>
+            <div class="step"><span class="num">3</span><div>Digite <strong>APELAWAR</strong> e confirme.</div></div>
+          </div>
+          <div class="cta-row">
+            <button class="btn brand" id="copySteps" aria-label="Copiar código APELAWAR do passo a passo">COPIAR APEL AWAR</button>
+            <button class="btn" id="openAR" aria-label="Ver demo de realidade aumentada">Ver demo AR</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Sobre o Criador">
+      <h2 style="text-align: center; margin-top: 28px; margin-bottom: 6px;">Conheça o Criador por trás do conteúdo</h2>
+      <div class="grid">
+        <article class="card" style="text-align: center;">
+          <img src="https://via.placeholder.com/150/7e22ce/fff/?text=APELAWAR" alt="https://i.ibb.co/1tkGhqzH/EF04-C6-F5-3-DA5-4-C01-8-FE4-C239-A7-D9-A54-C.gif" class="avatar">
+          <h3>Sobre APELAWAR</h3>
+          <p>Olá! Sou o criador de conteúdo focado em performance no Fortnite. Minha missão é ajudar jogadores de todos os níveis a melhorarem seu gameplay com as melhores configurações e dicas.</p>
+          <div class="cta-row" style="justify-content: center;">
+            <a class="btn" href="#social">Conheça minhas redes</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Tendências 2025 que você encontra aqui</h3>
+          <p>O site e o conteúdo são construídos para o futuro, garantindo a melhor experiência e informação para a comunidade.</p>
+          <ul style="list-style: none; padding: 0; margin-top: 12px;">
+            <li style="margin-bottom: 8px;"><span class="chip">UX Responsivo & Mobile-First</span> Layout rápido e adaptável a qualquer tela.</li>
+            <li style="margin-bottom: 8px;"><span class="chip">IA & Personalização</span> O chatbot sugere presets com base no seu dispositivo.</li>
+            <li style="margin-bottom: 8px;"><span class="chip">Omnichannel</span> Site + Telegram + Instagram + YouTube, tudo integrado.</li>
+            <li style="margin-bottom: 8px;"><span class="chip">Social Commerce</span> Cards prontos para compartilhar no Instagram e Shorts.</li>
+            <li><span class="chip">M-Commerce</span> Tudo otimizado para mobile.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Lojinha</h3>
+          <p>Skins, serviços e extras para a comunidade. Dê uma conferida para apoiar o canal de uma forma diferente!</p>
+          <div class="cta-row">
+            <a class="btn brand" href="https://4br.me/NtbmEqAR" target="_blank" rel="noopener" aria-label="Abrir a lojinha de skins e serviços">Abrir Lojinha</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="social" aria-label="Criador e canais">
+      <h2 style="text-align: center; margin-top: 28px; margin-bottom: 6px;">Redes Sociais & Comunidade</h2>
+      <p style="text-align: center; color:var(--muted); margin-bottom: 20px;">Siga-me para conteúdos exclusivos, anúncios e recompensas da comunidade.</p>
+      <div class="social" style="max-width: 680px; margin-inline: auto;">
+        <a class="btn" href="https://t.me/OverBan07" target="_blank" rel="noopener" aria-label="Ir para o Telegram de APELAWAR">Telegram</a>
+        <a class="btn" href="https://www.instagram.com/apela_warofc" target="_blank" rel="noopener" aria-label="Ir para o Instagram de APELAWAR">Instagram</a>
+        <a class="btn" href="https://youtube.com/@apelawar_yt" target="_blank" rel="noopener" aria-label="Ir para o canal de YouTube de APELAWAR">YouTube</a>
+        <a class="btn" href="https://br.pinterest.com/APELAWAR71/" target="_blank" rel="noopener" aria-label="Ir para o Pinterest de APELAWAR">Pinterest</a>
+      </div>
+    </section>
+
+    <section class="footer" aria-label="Rodapé">
+      Feito com ❤️ para a comunidade — use <strong>APELAWAR</strong> e receba novidades primeiro.
+    </section>
+  </main>
+
+  <button class="chat-fab" id="chatFab" aria-label="Abrir chat de suporte">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.42.84 4.5 2.15A5.5 5.5 0 0 1 12 21.35zM12 2.65l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.42.84 4.5 2.15A5.5 5.5 0 0 1 12 21.35z" stroke="#fff" stroke-width="1.8" fill="currentColor"/>
+    </svg>
+  </button>
+  <div class="chat-panel" id="chatPanel" role="dialog" aria-labelledby="chatTitle" aria-modal="true" tabindex="-1">
+    <div class="chat-head">
+      <div class="chat-title-wrapper">
+        <strong id="chatTitle">BOT CONFIG</strong>
+        <span class="verified-badge">
+          <span class="online-status"></span>
+          Online
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-8.62"/></svg>
+        </span>
+      </div>
+      <button class="btn ghost" id="chatClose" aria-label="Fechar chat">Fechar</button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="msg">Olá! Sou o <strong>BOT CONFIG</strong>. Para ter acesso a todas as nossas configurações completas, use o código <strong>APELAWAR</strong>.
+        <br>
+        <br>
+        Escolha sua plataforma para ver uma prévia das melhores configs:
+        <div class="msg-buttons">
+          <button onclick="handlePlatform('PC')">PC</button>
+          <button onclick="handlePlatform('CONSOLE')">CONSOLE</button>
+          <button onclick="handlePlatform('MOBILE')">MOBILE</button>
+        </div>
+      </div>
+    </div>
+    <div class="chat-foot">
+      <label for="chatInput" class="sr-only">Mensagem</label>
+      <input id="chatInput" placeholder="Ex: PC" />
+      <button class="btn brand" id="chatSend">Enviar</button>
+    </div>
+  </div>
+
+  <div class="ar-demo" id="arDemo" aria-hidden="true">
+    <div class="ar-modal" role="dialog" aria-modal="true" aria-labelledby="arTitle">
+      <h3 id="arTitle" style="margin-top:0">Demo RA — Sensibilidade em ambiente virtual</h3>
+      <div class="ar-stage">
+        <img src="https://i.ibb.co/1tkGhqzH/EF04-C6-F5-3-DA5-4-C01-8-FE4-C239-A7-D9-A54-C.gif" alt="Demo de realidade aumentada mostrando configurações sobrepostas ao jogo." style="width: 100%; height: auto; border-radius: 12px;"/>
+      </div>
+      <div class="cta-row" style="margin-top:12px">
+        <button class="btn brand" id="closeAR" aria-label="Fechar demo">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CODE = "APELAWAR";
+    const toast = (txt)=>{
+      const el = document.getElementById('toast-message');
+      el.textContent = txt;
+      el.classList.add('show');
+      setTimeout(()=>{ el.classList.remove('show'); }, 3000);
+    };
+    const copyCode = async (event)=>{
+      try{
+        await navigator.clipboard.writeText(CODE);
+        toast('Código copiado: APELAWAR');
+      }catch(e){
+        toast('Não foi possível copiar. Tente pressionar e segurar para copiar.');
+      }
+    };
+    ['copyTop','copyMain','copySteps','copyCreator'].forEach(id=>{
+      const btn = document.getElementById(id);
+      if(btn){ btn.addEventListener('click', copyCode); }
+    });
+    const fab = document.getElementById('chatFab');
+    const panel = document.getElementById('chatPanel');
+    const closeBtn = document.getElementById('chatClose');
+    const bodyEl = document.getElementById('chatBody');
+    const inputEl = document.getElementById('chatInput');
+    const sendBtn = document.getElementById('chatSend');
+    let lastActiveElement;
+    const openChat = ()=>{
+      lastActiveElement = document.activeElement;
+      panel.style.display='block';
+      panel.focus();
+      inputEl.focus();
+    };
+    const closeChat = ()=>{
+      panel.style.display='none';
+      if(lastActiveElement) lastActiveElement.focus();
+    };
+    fab.addEventListener('click', openChat);
+    closeBtn.addEventListener('click', closeChat);
+    const addMsg = (txt, user=false)=>{
+      const msg = document.createElement('div');
+      msg.className = 'msg' + (user ? ' user':'');
+      msg.innerHTML = txt;
+      bodyEl.appendChild(msg);
+      bodyEl.scrollTo({top: bodyEl.scrollHeight, behavior:'smooth'});
+    };
+    const handlePlatform = (platform) => {
+      addMsg(platform, true);
+      setTimeout(() => {
+        let response = '';
+        switch(platform) {
+          case 'PC':
+            response = '<strong>PC - CONFIGS AVANÇADAS</strong><br><br><strong>Mouse & Teclado:</strong><br>- Sensibilidade (X/Y): 8.5%<br>- DPI: 800<br>- eDPI: 68<br>- Configs de mira precisas.<br><br><strong>Controller:</strong><br>- Sensibilidade de visão: 45%<br>- Deadzone: 0.08<br>- Curva de entrada: Exponencial<br>- Configs de mira precisas.<br><br>Além disso, ao usar o código, você desbloqueia o painel de <strong>Otimização de FPS</strong> para placas de vídeo NVIDIA e AMD. <span style="color: var(--brand)">Para ter acesso a todas as nossas configurações completas, use o código <strong>APELAWAR</strong> na Loja de Itens.</span>';
+            break;
+          case 'CONSOLE':
+            response = '<strong>CONSOLE (PS5/Xbox) - CONFIGS AVANÇADAS</strong><br><br>- Sensibilidade de visão: 48%<br>- Sensibilidade de mira: 10%<br>- Curva de entrada: Linear<br>- Otimização de tempo de resposta. <br><br>Ao usar o código, você tem acesso às configurações de console mais recentes para reduzir o input lag e obter a melhor performance em 120 FPS. <span style="color: var(--brand)">Para ter acesso a todas as nossas configurações completas, use o código <strong>APELAWAR</strong> na Loja de Itens.</span>';
+            break;
+          case 'MOBILE':
+            response = '<strong>MOBILE - CONFIGS AVANÇADAS</strong><br><br>- Sensibilidade de visão: 70%<br>- 3D Resolution: 85%<br>- Sensibilidade de giroscópio: 2.0<br>- Configs de HUD competitivas.<br><br>Ao usar o código, você obtém acesso a otimizações de bateria, gráficos de desempenho para os modelos mais fracos e configs exclusivas para jogar no controle ou com touch. <span style="color: var(--brand)">Para ter acesso a todas as nossas configurações completas, use o código <strong>APELAWAR</strong> na Loja de Itens.</span>';
+            break;
+          default:
+            response = 'Por favor, clique em um dos botões para começar: <div class="msg-buttons"><button onclick="handlePlatform(\'PC\')">PC</button><button onclick="handlePlatform(\'CONSOLE\')">CONSOLE</button><button onclick="handlePlatform(\'MOBILE\')">MOBILE</button></div>';
+            break;
+        }
+        addMsg(response);
+      }, 500);
+    };
+
+    const handleSend = ()=>{
+      const v = inputEl.value.trim().toUpperCase();
+      if(!v) return;
+      addMsg(v, true);
+      inputEl.value = '';
+      setTimeout(()=>{
+        handlePlatform(v);
+      }, 400);
+    };
+    sendBtn.addEventListener('click', handleSend);
+    inputEl.addEventListener('keydown', (e)=>{ if(e.key==='Enter') handleSend(); });
+
+    const ar = document.getElementById('arDemo');
+    let arLastActiveElement;
+    const openAR = ()=>{
+      arLastActiveElement = document.activeElement;
+      ar.style.display='flex';
+      ar.setAttribute('aria-hidden','false');
+      document.querySelector('.ar-modal').focus();
+    };
+    const closeAR = ()=>{
+      ar.style.display='none';
+      ar.setAttribute('aria-hidden','true');
+      if(arLastActiveElement) arLastActiveElement.focus();
+    };
+    document.getElementById('openAR').addEventListener('click', openAR);
+    document.getElementById('closeAR').addEventListener('click', closeAR);
+    const trapFocus = (element) => {
+      const focusableEls = element.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      const firstFocusableEl = focusableEls[0];
+      const lastFocusableEl = focusableEls[focusableEls.length - 1];
+      element.addEventListener('keydown', (e) => {
+        const isTabPressed = (e.key === 'Tab');
+        if (!isTabPressed) { return; }
+        if (e.shiftKey) {
+          if (document.activeElement === firstFocusableEl) {
+            lastFocusableEl.focus();
+            e.preventDefault();
+          }
+        } else {
+          if (document.activeElement === lastFocusableEl) {
+            firstFocusableEl.focus();
+            e.preventDefault();
+          }
+        }
+      });
+    };
+    trapFocus(panel);
+    trapFocus(document.getElementById('arDemo').querySelector('.ar-modal'));
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      document.querySelectorAll('.pulse-glow, .pulse-fab').forEach(el=> el.style.animation='none');
+    }
+  </script>
+</body>
+</html>
